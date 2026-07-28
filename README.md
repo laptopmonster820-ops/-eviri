@@ -1,0 +1,2 @@
+# -eviri
+kitap çeviri işleri
